@@ -1,5 +1,7 @@
 .cache/
 build/
 CMakeFiles/
+deps/GLFW
+deps/GLM
 
 *.json
